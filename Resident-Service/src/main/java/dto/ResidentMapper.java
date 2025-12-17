@@ -1,0 +1,12 @@
+package dto;
+
+import entity.Resident;
+import org.mapstruct.Mapper;
+
+@Mapper(componentModel = "spring")
+public interface ResidentMapper {
+
+    Resident toEntity(ResidentDTO dto);
+
+    ResidentDTO toDTO(Resident resident);
+}
