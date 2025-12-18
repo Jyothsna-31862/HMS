@@ -1,6 +1,6 @@
-package dto;
+package com.residentservice.Resident.Service.dto;
 
-import entity.Resident;
+import com.residentservice.Resident.Service.entity.Resident;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")
